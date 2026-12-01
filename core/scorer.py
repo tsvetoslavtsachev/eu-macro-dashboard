@@ -248,7 +248,7 @@ def score_series(
             hz = float(np.clip(hz, -6.0, 6.0))
             dev_sigma = float(np.clip(dev_sigma, -6.0, 6.0))
     score = round(50.0 * (1.0 + math.tanh(hz / TANH_SLOPE)), 1)
-    direction = _health_direction(transformed, scored_val, med, scale, polarity)
+    direction = _health_direction(score_basis, val, med, scale, polarity)
     severity = severity_tier(dev_sigma)
 
     # z_raw = суров (над/под медианата) робастен z — полярностно-агностичен. z_score
