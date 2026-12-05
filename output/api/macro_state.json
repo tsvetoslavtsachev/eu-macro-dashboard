@@ -1,10 +1,10 @@
 {
   "region": "EA",
   "as_of_date": "2026-12-05",
-  "generated_at": "2026-12-05T06:02:54.428870Z",
+  "generated_at": "2026-12-05T11:10:23.449833Z",
   "executive_summary": {
     "regime_key": "disinflation_cooling",
-    "regime_label_bg": "Дезинфлация и охлаждане (индикирани)",
+    "regime_label_bg": "Дезинфлация и охлаждане",
     "css_class": "regime-cool",
     "narrative": "Синхронно охлаждане — labor и инфлация отстъпват заедно. Рискът се мести към overshooting, ако claims ускорят. Най-отклонена леща: Инфлация и цени — breadth 11% (свиване), 1 аномалии, 0 нови екстремума. За наблюдение следващия релиз: EA_OAT_BUND_SPREAD, FR_10Y (нови 5-годишни екстремуми).",
     "supporting_signals": [
@@ -13,7 +13,7 @@
       "Активни двойки: Stagflation test=both_down; fragmentation_risk=both_up; Inflation anchoring=both_down"
     ],
     "primary_driver": "stagflation_test",
-    "regime_confidence": "indicated",
+    "regime_confidence": "confirmed",
     "stale_excluded_count": 5,
     "stale_excluded_keys": [
       "EA_EXPORT_VOLUME",
