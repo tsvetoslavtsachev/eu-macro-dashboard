@@ -1,16 +1,16 @@
 {
   "region": "EA",
-  "as_of_date": "2026-12-05",
-  "generated_at": "2026-12-05T11:10:23.449833Z",
+  "as_of_date": "2026-12-12",
+  "generated_at": "2026-12-12T06:02:33.030289Z",
   "executive_summary": {
     "regime_key": "disinflation_cooling",
     "regime_label_bg": "Дезинфлация и охлаждане",
     "css_class": "regime-cool",
-    "narrative": "Синхронно охлаждане — labor и инфлация отстъпват заедно. Рискът се мести към overshooting, ако claims ускорят. Най-отклонена леща: Инфлация и цени — breadth 11% (свиване), 1 аномалии, 0 нови екстремума. За наблюдение следващия релиз: EA_OAT_BUND_SPREAD, FR_10Y (нови 5-годишни екстремуми).",
+    "narrative": "Синхронно охлаждане — labor и инфлация отстъпват заедно. Рискът се мести към overshooting, ако claims ускорят. Най-отклонена леща: Инфлация и цени — breadth 11% (свиване), 1 аномалии, 0 нови екстремума. За наблюдение следващия релиз: EA_OAT_BUND_SPREAD (нови 5-годишни екстремуми).",
     "supporting_signals": [
-      "Най-силна аномалия: EA_OAT_BUND_SPREAD z=+5.17 · NEW-5Y-MAX",
-      "4 нови екстремуми в top-9 (lookback 5г.)",
-      "Активни двойки: Stagflation test=both_down; fragmentation_risk=both_up; Inflation anchoring=both_down"
+      "Най-силна аномалия: EA_OAT_BUND_SPREAD z=+5.22 · NEW-5Y-MAX",
+      "3 нови екстремуми в top-8 (lookback 5г.)",
+      "Активни двойки: Stagflation test=both_down; fragmentation_risk=a_up_b_down; Inflation anchoring=both_down"
     ],
     "primary_driver": "stagflation_test",
     "regime_confidence": "confirmed",
@@ -25,8 +25,8 @@
   },
   "lenses": {
     "labor": {
-      "score": 36.8,
-      "health_z": -0.543,
+      "score": 36.2,
+      "health_z": -0.566,
       "direction": "contracting",
       "breadth_pct": 28.6,
       "anomalies_count": 1,
@@ -105,13 +105,27 @@
       ]
     },
     "growth": {
-      "score": 42.3,
-      "health_z": -0.309,
+      "score": 41.9,
+      "health_z": -0.329,
       "direction": "mixed",
-      "breadth_pct": 25.0,
+      "breadth_pct": 16.7,
       "anomalies_count": 1,
       "new_extreme_count": 0,
       "intra_divergences": [
+        {
+          "lens": "growth",
+          "group_a": "country_leading",
+          "group_b": "hard_activity",
+          "breadth_a": 0.0,
+          "breadth_b": 1.0,
+          "diff": -1.0,
+          "interpretation": "hard_activity е по-силна (100%) отколкото country_leading (0%) — разминаване +100%.",
+          "name_bg": "country_leading vs hard_activity",
+          "pair_id": "growth__country_leading__vs__hard_activity",
+          "slot_a_label": "country_leading",
+          "slot_b_label": "hard_activity",
+          "state": "a_down_b_up"
+        },
         {
           "lens": "growth",
           "group_a": "hard_activity",
@@ -125,6 +139,20 @@
           "slot_a_label": "hard_activity",
           "slot_b_label": "sentiment",
           "state": "a_up_b_down"
+        },
+        {
+          "lens": "growth",
+          "group_a": "country_leading",
+          "group_b": "sentiment",
+          "breadth_a": 0.0,
+          "breadth_b": 0.444,
+          "diff": -0.444,
+          "interpretation": "sentiment е по-силна (44%) отколкото country_leading (0%) — разминаване +44%.",
+          "name_bg": "country_leading vs sentiment",
+          "pair_id": "growth__country_leading__vs__sentiment",
+          "slot_a_label": "country_leading",
+          "slot_b_label": "sentiment",
+          "state": "a_down_b_up"
         }
       ]
     },
@@ -138,13 +166,41 @@
       "intra_divergences": []
     },
     "credit": {
-      "score": 37.9,
-      "health_z": -0.494,
+      "score": 40.0,
+      "health_z": -0.407,
       "direction": "mixed",
       "breadth_pct": 36.8,
-      "anomalies_count": 4,
-      "new_extreme_count": 2,
+      "anomalies_count": 3,
+      "new_extreme_count": 1,
       "intra_divergences": [
+        {
+          "lens": "credit",
+          "group_a": "policy_stance",
+          "group_b": "sovereign_yields",
+          "breadth_a": 1.0,
+          "breadth_b": 0.0,
+          "diff": 1.0,
+          "interpretation": "policy_stance е по-силна (100%) отколкото sovereign_yields (0%) — разминаване +100%.",
+          "name_bg": "policy_stance vs sovereign_yields",
+          "pair_id": "credit__policy_stance__vs__sovereign_yields",
+          "slot_a_label": "policy_stance",
+          "slot_b_label": "sovereign_yields",
+          "state": "a_up_b_down"
+        },
+        {
+          "lens": "credit",
+          "group_a": "policy_stance",
+          "group_b": "sovereign_spreads",
+          "breadth_a": 1.0,
+          "breadth_b": 0.2,
+          "diff": 0.8,
+          "interpretation": "policy_stance е по-силна (100%) отколкото sovereign_spreads (20%) — разминаване +80%.",
+          "name_bg": "policy_stance vs sovereign_spreads",
+          "pair_id": "credit__policy_stance__vs__sovereign_spreads",
+          "slot_a_label": "policy_stance",
+          "slot_b_label": "sovereign_spreads",
+          "state": "a_up_b_down"
+        },
         {
           "lens": "credit",
           "group_a": "bank_lending",
@@ -162,16 +218,16 @@
         {
           "lens": "credit",
           "group_a": "bank_lending",
-          "group_b": "sovereign_spreads",
+          "group_b": "sovereign_yields",
           "breadth_a": 0.5,
-          "breadth_b": 1.0,
-          "diff": -0.5,
-          "interpretation": "sovereign_spreads е по-силна (100%) отколкото bank_lending (50%) — разминаване +50%.",
-          "name_bg": "bank_lending vs sovereign_spreads",
-          "pair_id": "credit__bank_lending__vs__sovereign_spreads",
+          "breadth_b": 0.0,
+          "diff": 0.5,
+          "interpretation": "bank_lending е по-силна (50%) отколкото sovereign_yields (0%) — разминаване +50%.",
+          "name_bg": "bank_lending vs sovereign_yields",
+          "pair_id": "credit__bank_lending__vs__sovereign_yields",
           "slot_a_label": "bank_lending",
-          "slot_b_label": "sovereign_spreads",
-          "state": "a_down_b_up"
+          "slot_b_label": "sovereign_yields",
+          "state": "a_up_b_down"
         }
       ]
     },
@@ -208,10 +264,10 @@
         "credit"
       ],
       "peer_group": "sovereign_spreads",
-      "z_score": 5.173,
+      "z_score": 5.225,
       "direction": "up",
-      "current_value": 1.474,
-      "last_date": "2026-10-01",
+      "current_value": 1.517,
+      "last_date": "2026-11-01",
       "is_new_extreme": true,
       "new_extreme_direction": "max",
       "narrative_hint": "Core-but-not-DE EA stress proxy. Captures France-specific stress (e.g., 2024 budget crisis)."
@@ -238,12 +294,12 @@
         "credit"
       ],
       "peer_group": "sovereign_yields",
-      "z_score": 2.698,
+      "z_score": 2.587,
       "direction": "up",
-      "current_value": 4.89,
-      "last_date": "2026-10-01",
-      "is_new_extreme": true,
-      "new_extreme_direction": "max",
+      "current_value": 4.81,
+      "last_date": "2026-11-01",
+      "is_new_extreme": false,
+      "new_extreme_direction": null,
       "narrative_hint": "France sovereign yield — компонент на OAT-Bund spread. Core-but-not-DE EA stress indicator."
     },
     {
@@ -284,28 +340,13 @@
         "labor"
       ],
       "peer_group": "employment",
-      "z_score": -2.144,
+      "z_score": -2.064,
       "direction": "down",
-      "current_value": 0.3654,
+      "current_value": 0.3984,
       "last_date": "2026-07-01",
       "is_new_extreme": true,
       "new_extreme_direction": "min",
       "narrative_hint": "Домашна концепция за заетост (брой наети) от тримесечните нац. сметки. Допълва employment RATE (EA_LFS_EMP) с обемен сигнал — същата полярност. De-singleton-ва employment."
-    },
-    {
-      "series_id": "DE_10Y",
-      "name_bg": "Germany 10Y Bund yield (Maastricht measure)",
-      "lens": [
-        "credit"
-      ],
-      "peer_group": "sovereign_yields",
-      "z_score": 2.056,
-      "direction": "up",
-      "current_value": 3.416,
-      "last_date": "2026-10-01",
-      "is_new_extreme": false,
-      "new_extreme_direction": null,
-      "narrative_hint": "Germany 10Y, Maastricht-criterion measure. Reference за BTP-Bund / OAT-Bund spread изчисления."
     },
     {
       "series_id": "EA_GOV_INTEREST",
@@ -371,15 +412,15 @@
       "pair_id": "fragmentation_risk",
       "name_bg": "Фрагментационен риск",
       "question_bg": "ЕЦБ hike-овете разширяват ли периферните spreads?",
-      "state": "both_up",
-      "interpretation": "Fragmentation risk: hike-овете разширяват periphery spreads. Ако упорства — TPI activation candidate. 2011-2012 patron.",
+      "state": "a_up_b_down",
+      "interpretation": "Hike-ове + сжимащи се spreads — smooth transmission, credible policy.",
       "slot_a_label": "Политика (реална лихва + баланс)",
       "slot_b_label": "Sovereign spreads (BTP/OAT-Bund)",
       "breadth_a": 1.0,
-      "breadth_b": 1.0,
-      "state_raw": "both_up",
+      "breadth_b": 0.2,
+      "state_raw": "a_up_b_down",
       "breadth_a_raw": 1.0,
-      "breadth_b_raw": 1.0
+      "breadth_b_raw": 0.2
     },
     {
       "pair_id": "inflation_anchoring",
