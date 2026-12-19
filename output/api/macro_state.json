@@ -1,7 +1,7 @@
 {
   "region": "EA",
-  "as_of_date": "2026-12-12",
-  "generated_at": "2026-12-12T17:19:05.920064Z",
+  "as_of_date": "2026-12-19",
+  "generated_at": "2026-12-19T08:33:01.116238Z",
   "executive_summary": {
     "regime_key": "disinflation_cooling",
     "regime_label_bg": "Дезинфлация и охлаждане",
@@ -105,8 +105,8 @@
       ]
     },
     "growth": {
-      "score": 41.9,
-      "health_z": -0.329,
+      "score": 42.8,
+      "health_z": -0.291,
       "direction": "mixed",
       "breadth_pct": 16.7,
       "anomalies_count": 1,
@@ -116,49 +116,21 @@
           "lens": "growth",
           "group_a": "country_leading",
           "group_b": "hard_activity",
-          "breadth_a": 0.0,
-          "breadth_b": 1.0,
-          "diff": -1.0,
-          "interpretation": "hard_activity е по-силна (100%) отколкото country_leading (0%) — разминаване +100%.",
+          "breadth_a": 0.333,
+          "breadth_b": 0.75,
+          "diff": -0.417,
+          "interpretation": "hard_activity е по-силна (75%) отколкото country_leading (33%) — разминаване +42%.",
           "name_bg": "country_leading vs hard_activity",
           "pair_id": "growth__country_leading__vs__hard_activity",
           "slot_a_label": "country_leading",
           "slot_b_label": "hard_activity",
           "state": "a_down_b_up"
-        },
-        {
-          "lens": "growth",
-          "group_a": "hard_activity",
-          "group_b": "sentiment",
-          "breadth_a": 1.0,
-          "breadth_b": 0.444,
-          "diff": 0.556,
-          "interpretation": "hard_activity е по-силна (100%) отколкото sentiment (44%) — разминаване +56%.",
-          "name_bg": "hard_activity vs sentiment",
-          "pair_id": "growth__hard_activity__vs__sentiment",
-          "slot_a_label": "hard_activity",
-          "slot_b_label": "sentiment",
-          "state": "a_up_b_down"
-        },
-        {
-          "lens": "growth",
-          "group_a": "country_leading",
-          "group_b": "sentiment",
-          "breadth_a": 0.0,
-          "breadth_b": 0.444,
-          "diff": -0.444,
-          "interpretation": "sentiment е по-силна (44%) отколкото country_leading (0%) — разминаване +44%.",
-          "name_bg": "country_leading vs sentiment",
-          "pair_id": "growth__country_leading__vs__sentiment",
-          "slot_a_label": "country_leading",
-          "slot_b_label": "sentiment",
-          "state": "a_down_b_up"
         }
       ]
     },
     "inflation": {
-      "score": 42.8,
-      "health_z": -0.29,
+      "score": 42.7,
+      "health_z": -0.294,
       "direction": "mixed",
       "breadth_pct": 50.0,
       "anomalies_count": 1,
@@ -167,7 +139,7 @@
     },
     "credit": {
       "score": 40.0,
-      "health_z": -0.407,
+      "health_z": -0.406,
       "direction": "mixed",
       "breadth_pct": 36.8,
       "anomalies_count": 3,
@@ -232,10 +204,10 @@
       ]
     },
     "external": {
-      "score": 56.7,
-      "health_z": 0.269,
+      "score": 51.3,
+      "health_z": 0.05,
       "direction": "mixed",
-      "breadth_pct": 50.0,
+      "breadth_pct": 33.3,
       "anomalies_count": 2,
       "new_extreme_count": 0,
       "intra_divergences": [
@@ -288,6 +260,21 @@
       "narrative_hint": "EA-aggregate 2Y yield. Curve slope (10Y-2Y) проксира policy expectations и recession risk."
     },
     {
+      "series_id": "EA_TRADE_BALANCE",
+      "name_bg": "Търговски баланс (стоки, извън-ЕА, M€, SCA)",
+      "lens": [
+        "external"
+      ],
+      "peer_group": "external_balance",
+      "z_score": -3.284,
+      "direction": "down",
+      "current_value": -20613.4,
+      "last_date": "2026-10-01",
+      "is_new_extreme": false,
+      "new_extreme_direction": null,
+      "narrative_hint": "Стоковият баланс с третите страни. Срив към дефицит (2022) = енергийната сметка изпреварва износа. Полярност +1."
+    },
+    {
       "series_id": "FR_10Y",
       "name_bg": "France 10Y government bond yield",
       "lens": [
@@ -301,21 +288,6 @@
       "is_new_extreme": false,
       "new_extreme_direction": null,
       "narrative_hint": "France sovereign yield — компонент на OAT-Bund spread. Core-but-not-DE EA stress indicator."
-    },
-    {
-      "series_id": "EA_TRADE_BALANCE",
-      "name_bg": "Търговски баланс (стоки, извън-ЕА, M€, SCA)",
-      "lens": [
-        "external"
-      ],
-      "peer_group": "external_balance",
-      "z_score": -2.322,
-      "direction": "down",
-      "current_value": -8677.6,
-      "last_date": "2026-09-01",
-      "is_new_extreme": false,
-      "new_extreme_direction": null,
-      "narrative_hint": "Стоковият баланс с третите страни. Срив към дефицит (2022) = енергийната сметка изпреварва износа. Полярност +1."
     },
     {
       "series_id": "EA_SELLING_PRICE_EXP",
@@ -462,7 +434,7 @@
       "breadth_b": 0.5,
       "state_raw": "transition",
       "breadth_a_raw": 0.444,
-      "breadth_b_raw": 1.0
+      "breadth_b_raw": 0.75
     },
     {
       "pair_id": "growth_labor_lead_lag",
@@ -475,7 +447,7 @@
       "breadth_a": 0.5,
       "breadth_b": 0.0,
       "state_raw": "a_up_b_down",
-      "breadth_a_raw": 1.0,
+      "breadth_a_raw": 0.75,
       "breadth_b_raw": 0.25
     }
   ],
