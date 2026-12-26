@@ -1,7 +1,7 @@
 {
   "region": "EA",
-  "as_of_date": "2026-12-19",
-  "generated_at": "2026-12-19T08:45:40.055676Z",
+  "as_of_date": "2026-12-26",
+  "generated_at": "2026-12-26T06:05:27.765128Z",
   "executive_summary": {
     "regime_key": "disinflation_cooling",
     "regime_label_bg": "Дезинфлация и охлаждане",
@@ -139,7 +139,7 @@
     },
     "credit": {
       "score": 40.0,
-      "health_z": -0.406,
+      "health_z": -0.404,
       "direction": "mixed",
       "breadth_pct": 36.8,
       "anomalies_count": 3,
