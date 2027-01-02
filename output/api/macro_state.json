@@ -1,7 +1,7 @@
 {
   "region": "EA",
-  "as_of_date": "2026-12-26",
-  "generated_at": "2026-12-26T09:03:22.620467Z",
+  "as_of_date": "2027-01-02",
+  "generated_at": "2027-01-02T06:02:32.612734Z",
   "executive_summary": {
     "regime_key": "disinflation_cooling",
     "regime_label_bg": "Дезинфлация и охлаждане",
@@ -138,8 +138,8 @@
       "intra_divergences": []
     },
     "credit": {
-      "score": 40.0,
-      "health_z": -0.404,
+      "score": 40.3,
+      "health_z": -0.393,
       "direction": "mixed",
       "breadth_pct": 36.8,
       "anomalies_count": 3,
@@ -251,10 +251,10 @@
         "credit"
       ],
       "peer_group": "sovereign_yields",
-      "z_score": 4.905,
+      "z_score": 4.597,
       "direction": "up",
-      "current_value": 3.3415,
-      "last_date": "2026-11-01",
+      "current_value": 3.2737,
+      "last_date": "2026-12-01",
       "is_new_extreme": false,
       "new_extreme_direction": null,
       "narrative_hint": "EA-aggregate 2Y yield. Curve slope (10Y-2Y) проксира policy expectations и recession risk."
